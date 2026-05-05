@@ -2,6 +2,11 @@
   "name": "electronic-ecommerce-shop-with-dashboard",
   "version": "0.1.0",
   "private": true,
+  "author": {
+    "name": "Akhil Shijo",
+    "email": "mrakhilshijo@gmail.com",
+    "url": "https://akhilshijoinnov.site"
+  },
   "scripts": {
     "dev": "prisma generate && next dev",       
     "build": "prisma generate && next build",   

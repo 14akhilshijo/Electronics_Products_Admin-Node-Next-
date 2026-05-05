@@ -1,18 +1,21 @@
 <h1>Electronics eCommerce Shop With Admin Dashboard in Next.js and Node.js</h1>
 
-<p><b>Electronics eCommerce shop with admin dashboard in Next.js and Node.js</b> is a <b>free eCommerce store</b> developed using Next.js, Node.js and MySQL. The application is completely built from scratch(custom design) and completely responsive.
-Singitronic is a modern online shop that specializes in selling all types of electronic products. The goal of the project is to create a modern web application <b>by following key stages in software engineering</b>. 
-Originally created by me and my friend Bojan Cesnak (@cesnak02) as part of our college exam in Software Engineering, this project has now evolved into <strong>an open-source community project</strong>. Together with the application, we created detailed <b>40 pages software engineering documentation</b>. We will describe the main parts of the documentaion in the repository description. Main resource for the software engineering documentation is the book „Razvoj aplikativnog softvera“ by Singidunum University professor Violeta Tomašević. Also, college lectures by Violeta Tomašević and Petar Kresoja helped us a lot with the implementation of the application.</p>
+<p><b>Electronics eCommerce shop with admin dashboard in Next.js and Node.js</b> is a <b>free eCommerce store</b> developed using Next.js, Node.js and MySQL. The application is completely built from scratch (custom design) and completely responsive.
+This is a modern online shop that specializes in selling all types of electronic products. The goal of the project is to create a modern web application <b>by following key stages in software engineering</b>.</p>
 
-<h2>More work</h2>
-<a href="https://www.kuzmanovicaleksandar.com" target="_blank">www.kuzmanovicaleksandar.com</a><br />
-<a href="https://github.com/Kuzma02/VSD-Official-Website" target="_blank">Car Parts Company Official Website in Next.js</a><br />
-<a href="https://github.com/Kuzma02/Luxury-Cosmetics-eCommerce-NextJS" target="_blank">Luxury Cosmetics eCommerce Shop in Next.js</a><br />
-<a href="https://github.com/Kuzma02/Free-Admin-Dashboard" target="_blank">Premium Custom Admin Dashboard</a><br />
-<a href="https://github.com/Kuzma02/Fashion-eCommerce-Shop-in-React" target="_blank">Premium Fashion eCommerce Shop</a>
+<h2>Owner / Maintainer</h2>
+<p>
+  <b>Akhil Shijo</b><br />
+  Phone: <a href="tel:+918137864105">+91 8137864105</a><br />
+  Email: <a href="mailto:mrakhilshijo@gmail.com">mrakhilshijo@gmail.com</a><br />
+  Location: Idukki, Kerala, India<br />
+  Website: <a href="https://akhilshijoinnov.site" target="_blank">https://akhilshijoinnov.site</a><br />
+  LinkedIn: <a href="https://www.linkedin.com/in/akhil-shijo/" target="_blank">https://www.linkedin.com/in/akhil-shijo/</a><br />
+  GitHub: <a href="https://github.com/14akhilshijo" target="_blank">https://github.com/14akhilshijo</a>
+</p>
 
 <h2>2. Software engineering process</h2>
-<p>During the design and modeling of the software, we decided to use the cascade model(waterfall model). We decided on it considering its simplicity, easy project monitoring and easy application of the model. The cascade model is probably the oldest published model. It was first published in 1970 and represents a high level of abstraction. The stages in the model are connected in cascade, and the model itself is organized so that the next level is passed only after the completion of the previous level.</p>
+<p>During the design and modeling of the software, we decided to use the cascade model (waterfall model). We decided on it considering its simplicity, easy project monitoring and easy application of the model. The cascade model is probably the oldest published model. It was first published in 1970 and represents a high level of abstraction. The stages in the model are connected in cascade, and the model itself is organized so that the next level is passed only after the completion of the previous level.</p>
 
 ![cascade model photo](https://github.com/Kuzma02/Electronics-eCommerce-Shop-With-Admin-Dashboard-NextJS-NodeJS/assets/138793624/2c8546ba-b57f-4467-9db9-d09cec46beb2)
 
@@ -51,7 +54,6 @@ As the above image shows, we documented each our test example in terms of test I
 
 ![errors in testing script](https://github.com/Kuzma02/Electronics-eCommerce-Shop-With-Admin-Dashboard-NextJS-NodeJS/assets/138793624/507fa099-2039-47ce-a38b-209166a8d5c4)
 
-
 <p>During the software testing process, we documented each error found in the error report form. As shown in the image above, each error has its own unique error ID and a detailed description of the error containing: date of identifying an error, date of troubleshooting an error, error priority, type of error, file name, testing phase.</p>
 
 <h3>6.1. Ad hoc testing</h3>
@@ -72,7 +74,7 @@ We have applied this method by examining the code after each new added functiona
 <p>The black box method:</p>
 <ol>
   <li><p>Equivalence partitioning</p></li>
-  <li><p>Boundary Value Analysis – BVA</p></li>
+  <li><p>Boundary Value Analysis - BVA</p></li>
 </ol>
 <p>The white box method:</p>
 <ol>
@@ -89,10 +91,10 @@ We have applied this method by examining the code after each new added functiona
 <p>As the image above shows we found a total of 28 errors in integration testing of 103 total errors found, which in our testing, integration testing has efficiency with 27.2%.</p>
 
 <h3>6.5. End-to-end testing</h3>
-<p>End-to-end testing is the highest, final level of testing. It is checks whether the system, as a whole, acts in accordance with the specification of the requests set by the customer. Since most functional requirements have already been verified at lower levels of testing, now emphasis is on non-functional requirements, such as speed, reliability, efficiency…</p>
+<p>End-to-end testing is the highest, final level of testing. It checks whether the system, as a whole, acts in accordance with the specification of the requests set by the customer. Since most functional requirements have already been verified at lower levels of testing, now emphasis is on non-functional requirements, such as speed, reliability, efficiency.</p>
 
 <h3>6.6. Error records at a specified time interval</h3>
-<p>During testing, we recorded the found mistakes by days. The next diagram helped us know how to know how our testing progresses.</p>
+<p>During testing, we recorded the found mistakes by days. The next diagram helped us know how our testing progresses.</p>
 
 ![diagram about erros by days](https://github.com/Kuzma02/Electronics-eCommerce-Shop-With-Admin-Dashboard-NextJS-NodeJS/assets/138793624/1b99f3f8-d344-48a5-a973-6764b7e3f7bf)
 
@@ -103,11 +105,10 @@ We have applied this method by examining the code after each new added functiona
 
 ![error frequency](https://github.com/Kuzma02/Electronics-eCommerce-Shop-With-Admin-Dashboard-NextJS-NodeJS/assets/138793624/d90292b7-579d-4267-a88d-485ee70dc275)
 
-<h2>Singitronic – Key features</h2>
-<p>Singitronic is Next.js and Node.js full-stack e-commerce website with a <b>free source code</b>. Our application comes with the fully functional <b>admin panel</b> and it is fully open-source. Our <b>free online store website</b> is completely responsive and manually tested. You can use our e-commerce project as a template or boilerplate for you next project. Our ecommerce shop template and Next.js ecommerce theme is fully customized for all your needs. It is available for <b>free download</b> and can be used as an ecommerce example for all your future projects. </p>
+<h2>Key features</h2>
+<p>This is a Next.js and Node.js full-stack e-commerce website with a <b>free source code</b>. The application comes with the fully functional <b>admin panel</b> and it is fully open-source. The <b>free online store website</b> is completely responsive and manually tested. You can use this e-commerce project as a template or boilerplate for your next project. The ecommerce shop template and Next.js ecommerce theme is fully customized for all your needs. It is available for <b>free download</b> and can be used as an ecommerce example for all your future projects.</p>
 <h3>Is Next.js good for eCommerce?</h3>
-<p>Next.js is currently one of the best ways for developing custom eCommerce solutions. It’s benefits include improved performance, SEO-friendliness, easy development and deployment, excellent developer experience, and the ability to handle versatile and scalable projects. By leveraging Next.js, developers can create compelling web applications that deliver an exceptional user experience while maintaining optimal performance.</p>
-
+<p>Next.js is currently one of the best ways for developing custom eCommerce solutions. Its benefits include improved performance, SEO-friendliness, easy development and deployment, excellent developer experience, and the ability to handle versatile and scalable projects. By leveraging Next.js, developers can create compelling web applications that deliver an exceptional user experience while maintaining optimal performance.</p>
 
 <h2>Step-by-step video instructions for running the app</h2>
 
@@ -140,7 +141,6 @@ DATABASE_URL="mysql://username:password@localhost:3306/singitronic_nextjs?sslmod
 
 <p>8. Now you need to open your terminal of choice in the root folder of the project and write:</p>
 
-
 ```
 npm install
 ```
@@ -172,15 +172,13 @@ cd ..
 node app.js
 ```
 
-<p>13. While your backend is running you need to open another terminal(don't stop the backend). In the second terminal, you need to make sure you are in your root project folder and write the following:</p>
+<p>13. While your backend is running you need to open another terminal (don't stop the backend). In the second terminal, you need to make sure you are in your root project folder and write the following:</p>
 
 ```
 npm run dev
 ```
 
 <p>14. Open <a href="http://localhost:3000" target="_blank">http://localhost:3000</a> and see it live!</p>
-
-
 
 <h2>Project screenshots</h2>
 
@@ -228,7 +226,7 @@ npm run dev
 
 ![singitronic admin products page](https://github.com/Kuzma02/Electronics-eCommerce-Shop-With-Admin-Dashboard-NextJS-NodeJS/assets/138793624/e26822ab-6c7e-4474-9161-288a5bb3476f)
 
-<h3>Admin dashboard - All categories page<h3>
+<h3>Admin dashboard - All categories page</h3>
 
 ![singitronic admin categories page](https://github.com/Kuzma02/Electronics-eCommerce-Shop-With-Admin-Dashboard-NextJS-NodeJS/assets/138793624/9e4a54d7-5bbb-4f1b-bdab-43c1079510e1)
 
